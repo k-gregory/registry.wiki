@@ -1,8 +1,10 @@
 Welcome to the registry wiki!
 
 # Technology stack:
-- Java (backend)
+- Backend
+  - Java
   - Spring (web framework)
-- Vue2 (frontend)
-- Bulma (frontend components library)
+- Frontend
+  - Vue2
+  - Bulma (frontend components library)
 - Travis-CI (CI/CD system)
