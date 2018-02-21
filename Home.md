@@ -2,5 +2,5 @@ Welcome to the registry wiki!
 
 # Technology stack:
 - Java (backend)
-- JS-vue (frontend)
+- Vue2 (frontend)
 - Travis-CI (CI/CD system)
