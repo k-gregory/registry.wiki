@@ -8,3 +8,4 @@ Welcome to the registry wiki!
   - Vue2
   - Bulma (frontend components library)
 - Travis-CI (CI/CD system)
+- Ansible (configuration management and application deployment)
