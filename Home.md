@@ -4,6 +4,7 @@ Welcome to the registry wiki!
 - Backend
   - Java
   - Spring (web framework)
+  - PostgreSQL
 - Frontend
   - Vue2
   - Bulma (frontend components library)
